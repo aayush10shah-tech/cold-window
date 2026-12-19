@@ -1,0 +1,36 @@
+{
+  "people": 999,
+  "rules": [
+    {
+      "name": "Five days for everyone",
+      "caught": 0,
+      "extra": 0
+    },
+    {
+      "name": "As long as last time",
+      "caught": 0.4546,
+      "extra": 0.3272
+    },
+    {
+      "name": "Cold Window: likely",
+      "caught": 0.4321,
+      "extra": 0.1916
+    },
+    {
+      "name": "Cold Window: likely or maybe",
+      "caught": 0.9116,
+      "extra": 1.9374
+    }
+  ],
+  "calibration": {
+    "likely": 0.6595,
+    "maybe": 0.1909,
+    "clear": 0.0144
+  },
+  "weather": {
+    "cities": 12,
+    "days": 1080,
+    "gain": 12,
+    "notAfternoon": 0.4213
+  }
+}
