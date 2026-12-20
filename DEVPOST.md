@@ -1,4 +1,4 @@
-**Track 1: Patient Experience & Support.** High school, solo.
+**Tracks:** CodeTheCure Winter: Patient Experience & Support (high school). FRONTIER//26: SHIP. GenHacks: Open. Solo project by Aayush Shah.
 
 **[See the example](https://aayush10shah-tech.github.io/cold-window/#/sample/today)** (nothing to install or fill in) or **[set up your own window](https://aayush10shah-tech.github.io/cold-window/)**.
 
