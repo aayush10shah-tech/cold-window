@@ -1,0 +1,35 @@
+[
+ {"scene": "title", "pre": 0.9, "lines": [
+  ["Imagine it's January, and one sip of cold water makes your throat feel like it's closing.", 0.35],
+  ["Touching the steering wheel makes your hands go numb.", 0.5],
+  ["This is oxaliplatin, a chemotherapy drug often given for colon cancer.", 0.8]]},
+ {"scene": "problem", "pre": 0.3, "lines": [
+  ["In a trial with 346 patients, 89% had sudden nerve symptoms in the first cycle.", 0.45],
+  ["Patients are told to avoid cold. One source says for five days. Another says a few days. A third says it can be weeks.", 0.45],
+  ["So which days? Which hour is the least bad for going out? And how long will it last for me?", 0.8]]},
+ {"scene": "window", "pre": 0.4, "lines": [
+  ["Cold Window answers that. Dana is made up, but the weather is real: Minneapolis, January 2026.", 0.45],
+  ["Every pane is one day. Frost marks the days when cold will likely hurt.", 0.45],
+  ["Dana's care team said five days. They end on Saturday. But Dana's own notes say it will likely last until Monday. And Monday morning feels like 29 below.", 0.8]]},
+ {"scene": "learn", "pre": 0.2, "lines": [
+  ["It learns from one question a day. If the answer is no, the later panes clear, but the care team's days stay frosted.", 0.6],
+  ["If it's a lot, the frost comes back. Notes can make the window longer, but never shorter than the care team said.", 0.8]]},
+ {"scene": "cycles", "pre": 0.2, "lines": [
+  ["Here, one stitch is one day. Over five cycles, it grew from 2 days to 8.", 0.8]]},
+ {"scene": "scarf", "pre": 0.3, "lines": [
+  ["Going out is a knitted scarf, with one stripe for each hour. Today the morning is best: 21 degrees at 9 am, and 6 below by 5 pm.", 0.45],
+  ["Next to it is what hospitals tell patients to do, each with its source.", 0.8]]},
+ {"scene": "things", "pre": 0.3, "lines": [
+  ["Can I drink this? A glass from the fridge needs about three hours on the counter.", 0.5],
+  ["Milk would need just as long, but it may only stand out for two. So the app says: warm it up.", 0.8]]},
+ {"scene": "card", "pre": 0.3, "lines": [
+  ["For the people around you, there's a fridge card in English and Spanish, a link for whoever shops or drives, and one page for the care team.", 0.9]]},
+ {"scene": "how", "pre": 0.4, "lines": [
+  ["How it works: it's TypeScript and React, with no server and no account. Notes stay on the device.", 0.4],
+  ["A Bayesian filter weighs 72 possible lengths against the notes.", 0.4],
+  ["On 999 made-up patients, it warned about 91% of the cold days after day five. Copying last time's length caught 45%.", 0.4],
+  ["No patient has used it yet. The next step is to show it to an oncology nurse.", 0.8]]},
+ {"scene": "end", "pre": 0.4, "lines": [
+  ["Claude Code helped write the code and this video. The app itself uses no AI.", 0.45],
+  ["Cold Window. For the days when cold hurts.", 1.8]]}
+]
