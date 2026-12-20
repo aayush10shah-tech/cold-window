@@ -2,7 +2,7 @@
 
 **Plan the days after oxaliplatin chemotherapy, when cold can hurt.**
 
-[Open the app](https://aayush10shah-tech.github.io/cold-window/) · [See the example](https://aayush10shah-tech.github.io/cold-window/#/sample/today) · Made for the CodeTheCure Winter Hackathon, track 1: Patient Experience & Support
+[Open the app](https://aayush10shah-tech.github.io/cold-window/) · [See the example](https://aayush10shah-tech.github.io/cold-window/#/sample/today) · [Watch the film (2:32)](https://youtu.be/zo4qTfH52G8) · Made for the CodeTheCure Winter Hackathon, track 1: Patient Experience & Support
 
 ![The Today screen: a window with one frosted pane for each day that cold is likely to hurt](docs/screenshots/01-today.png)
 
